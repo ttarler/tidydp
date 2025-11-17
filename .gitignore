@@ -31,3 +31,7 @@ Thumbs.db
 *.Rcheck/
 /doc/
 /Meta/
+
+# CRAN submission
+CRAN-SUBMISSION
+CRAN_SUBMISSION_GUIDE.md
