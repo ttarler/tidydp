@@ -75,7 +75,9 @@ sensitivity_count <- function() {
 
 #' Calculate L1 Sensitivity for Sum Queries
 #'
-#' For sum queries, sensitivity depends on the range of values
+#' For sum queries with bounded data, the sensitivity is the maximum change in the sum
+#' when one record is substituted (changed from any value to any other value in the range).
+#' This uses the standard substitution model for differential privacy.
 #'
 #' @param lower Lower bound of the data range
 #' @param upper Upper bound of the data range
@@ -83,7 +85,9 @@ sensitivity_count <- function() {
 #' @return Numeric sensitivity value
 #' @keywords internal
 sensitivity_sum <- function(lower, upper) {
-  return(max(abs(lower), abs(upper)))
+  # Standard substitution model: changing one record from lower to upper
+  # changes the sum by (upper - lower)
+  return(upper - lower)
 }
 
 #' Calculate L2 Sensitivity for Mean Queries

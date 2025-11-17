@@ -39,6 +39,6 @@ test_that("Invalid sensitivity throws error", {
 test_that("Sensitivity calculations are correct", {
   expect_equal(tidydp:::sensitivity_count(), 1)
   expect_equal(tidydp:::sensitivity_sum(0, 10), 10)
-  expect_equal(tidydp:::sensitivity_sum(-5, 5), 5)
+  expect_equal(tidydp:::sensitivity_sum(-5, 5), 10)  # Substitution model: upper - lower
   expect_equal(tidydp:::sensitivity_mean(0, 100, 10), 10)
 })
