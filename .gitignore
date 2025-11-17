@@ -9,9 +9,6 @@
 *.tar.gz
 *.zip
 
-# Documentation
-/man/*.Rd
-
 # Temporary files
 *~
 *.swp
@@ -34,5 +31,3 @@ Thumbs.db
 *.Rcheck/
 /doc/
 /Meta/
-DP_MECHANISMS_ANALYSIS.md
-VERIFICATION_SUMMARY.md

@@ -1,12 +1,14 @@
 #' tidydp: Tidy Differential Privacy
 #'
 #' A tidy-style interface for applying differential privacy to data frames.
+#' Provides pipe-friendly functions to add calibrated noise, compute private
+#' statistics, and track privacy budgets using the epsilon-delta differential
+#' privacy framework.
 #'
-#' @docType package
-#' @name tidydp
+#' @keywords internal
 #' @importFrom magrittr %>%
 #' @importFrom stats rnorm runif aggregate
-NULL
+"_PACKAGE"
 
 #' Pipe operator
 #'
