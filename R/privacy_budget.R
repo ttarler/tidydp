@@ -108,6 +108,11 @@ spend_privacy_budget <- function(budget, epsilon_spent, delta_spent = 0, operati
 #' @param x A privacy budget object
 #' @param ... Additional arguments (unused)
 #'
+#' @return Returns the privacy budget object invisibly. Called primarily for the
+#'   side effect of printing budget information to the console, including total
+#'   epsilon and delta budgets, amounts spent, remaining budget, composition method,
+#'   and number of operations executed.
+#'
 #' @export
 print.privacy_budget <- function(x, ...) {
   cat("Privacy Budget\n")

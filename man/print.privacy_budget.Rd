@@ -11,6 +11,12 @@
 
 \item{...}{Additional arguments (unused)}
 }
+\value{
+Returns the privacy budget object invisibly. Called primarily for the
+  side effect of printing budget information to the console, including total
+  epsilon and delta budgets, amounts spent, remaining budget, composition method,
+  and number of operations executed.
+}
 \description{
 Print Privacy Budget
 }
