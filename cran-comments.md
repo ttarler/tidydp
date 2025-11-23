@@ -6,12 +6,11 @@ This is a resubmission addressing the feedback from CRAN reviewers.
 ## Changes Made in This Version
 
 ### 1. Added References to DESCRIPTION
-Added comprehensive references to the foundational differential privacy literature:
+Added references to the foundational differential privacy literature:
 - Dwork et al. (2006) <doi:10.1007/11681878_14> - "Calibrating Noise to Sensitivity in Private Data Analysis" (introduces the Laplace mechanism)
-- Dwork and Roth (2014) <doi:10.1561/0400000042> - "The Algorithmic Foundations of Differential Privacy" (comprehensive treatment including Gaussian mechanism)
-- Rubinstein (2017) <doi:10.21105/joss.00510> - The 'diffpriv' R package, which this package complements with a tidy-style interface
+- Dwork and Roth (2014) <doi:10.1561/0400000042> - "The Algorithmic Foundations of Differential Privacy" (comprehensive textbook including Gaussian mechanism)
 
-These references establish the mathematical foundations for the mechanisms implemented in the package and acknowledge the existing R ecosystem for differential privacy.
+These references establish the mathematical foundations for the mechanisms implemented in the package.
 
 ### 2. Added \value Tag to Documentation
 Added the missing `\value` tag to `print.privacy_budget.Rd`:
@@ -61,16 +60,17 @@ This is:
 ## Verification of Fixes
 
 ### References in DESCRIPTION
-The DESCRIPTION file now includes comprehensive citations:
+The DESCRIPTION file now includes properly verified citations:
 ```
 Description: A tidy-style interface for applying differential privacy to data frames.
     Provides pipe-friendly functions to add calibrated noise, compute private statistics,
     and track privacy budgets using the epsilon-delta differential privacy framework.
     Implements the Laplace mechanism (Dwork et al. 2006 <doi:10.1007/11681878_14>) and
     the Gaussian mechanism for achieving differential privacy as described in Dwork and
-    Roth (2014) <doi:10.1561/0400000042>. The package provides a tidy-style API similar
-    in spirit to the 'diffpriv' package (Rubinstein 2017 <doi:10.21105/joss.00510>).
+    Roth (2014) <doi:10.1561/0400000042>.
 ```
+
+Both DOIs have been verified and link to the actual academic publications.
 
 ### \value Tag in print.privacy_budget.Rd
 The documentation now includes:
